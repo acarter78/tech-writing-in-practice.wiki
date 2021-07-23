@@ -15,5 +15,13 @@ Documentation formatting lesson complete.
 ### Image testing
 ![My Helpers](https://github.com/acarter78/tech-writing-in-practice/blob/main/B%26C.jpg)
 
+## Video testing
+<div align = "left">
+<a href="https://www.youtube.com/watch?v=SJlgTlC7Jc4">
+<img src="https://img.youtube.com/vi/SJlgTlC7Jc4/0.jpg"style="widtch:100%;">
+</a>
+</div>
+
+
 ### Email testing
 [test@fireb.com](mailto:test@fireb.com)
