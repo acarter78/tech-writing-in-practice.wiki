@@ -9,3 +9,6 @@ Documentation formatting lesson complete.
 
 **Image testing**
 ![My Helpers](https://github.com/acarter78/tech-writing-in-practice/blob/main/B%26C.jpg)
+
+**Email testing:**
+[test@fireb.com](mailto:test@fireb.com)
