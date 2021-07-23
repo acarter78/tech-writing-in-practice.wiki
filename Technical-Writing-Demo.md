@@ -4,8 +4,9 @@ Documentation formatting lesson complete.
 
 # Table of Contents
 1. [Table testing](###Table-testing)
-2. [Image testing](##Image-testing)
-3. [Email testing](##Email-testing)
+1. [Image testing](##Image-testing)
+1. [Video testing](##Video-testing)
+1. [Email testing](##Email-testing)
 
 ### Table testing
 | Column A | Column B | Column C |
